@@ -1,0 +1,65 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>VP02 · Inserción «100 % tuyo» para el corte de anuncio</title>
+<style>@font-face{font-family:M;src:url(montserrat-latin.woff2) format("woff2");font-weight:100 900}*{margin:0;padding:0}html,body{overflow:hidden;background:#000}#cv{position:absolute;left:0;top:0}.pre{position:absolute;left:-9999px}</style></head><body>
+<canvas id="cv"></canvas><div class="pre" id="pre"></div>
+<script src="node_modules/gsap/dist/gsap.min.js"></script><script src="comun.js"></script><script src="iconos-apple.js"></script><script src="voz/vp02ins/words.js"></script><script src="kit-3d-apple.js"></script>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script><script type="module">import * as THREE from 'three'; window.THREE = THREE; window.dispatchEvent(new Event('three'));</script>
+<script>
+// Plano insertado en el corte de 45 s del anuncio: el mensaje central (programa hecho para tu empresa, 100 % tuyo, sin cuotas…). Solo vertical 1080x1920.
+(async () => {
+const PW = innerWidth, PH = innerHeight, W = 1080, H = 1920, SC = PW / W, IA = window.ICONOS, WD = window.WORDS, T = (i) => WD[i].s, DUR = 10.7;
+const D3 = location.hash.includes('3d'); const cv = document.getElementById('cv'); cv.width = PW; cv.height = PH; let X = cv.getContext('2d'); const CA = document.createElement('canvas'), CB = document.createElement('canvas'); CA.width = CB.width = PW; CA.height = CB.height = PH;
+const BLUE = '#3b82f6', BLUE2 = '#1d4ed8', BLUE3 = '#7cb0ff', TX = '#eef2f8';
+const cl = (x) => Math.max(0, Math.min(1, x)), lerp = (a, b, p) => a + (b - a) * p, eo = (p) => 1 - Math.pow(1 - cl(p), 3), eio = (p) => { p = cl(p); return p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; };
+const bk = (p) => { p = cl(p); const c = 1.9; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); }, ap = (t, a, d = .32) => bk((t - a) / d);
+const rnd = (i, k = 0) => { const x = Math.sin(i * 127.1 + k * 311.7 + 7.3) * 43758.5453; return x - Math.floor(x); };
+const SFX = []; window.SFX = SFX; const sfx = (t, k, g = .35) => SFX.push([+t.toFixed(3), k, g]);
+const font = (s, w = 800) => `${w} ${s}px M`; const rr = (x, y, w, h, r) => { X.beginPath(); X.roundRect(x, y, w, h, r); };
+function txt(s, x, y, { s: z = 60, w = 800, c = TX, a = 'center', al = 1, ls = 0 } = {}) { if (al <= 0) return; X.save(); X.globalAlpha *= al; X.font = font(z, w); X.letterSpacing = ls + 'px'; X.fillStyle = c; X.textAlign = a; X.textBaseline = 'middle'; X.fillText(s, x, y); X.restore(); }
+const im = new Image(); im.src = 'tex/vp01/s8-inicio.jpg'; document.getElementById('pre').appendChild(im); await new Promise((r) => im.complete ? r() : (im.onload = im.onerror = r));
+await document.fonts.load('900 60px M'); await document.fonts.load('800 60px M'); await document.fonts.load('700 30px M');
+const FILAS = [['Sin cuotas', 'euro', 'azul', 10], ['Sin suscripciones', 'calendario', 'morado', 12], ['Sin pagar por usuario', 'persona', 'naranja', 14], ['Sin volver a pagar por usarlo', 'candado', 'verde', 19]];
+function draw(t) {
+  X.setTransform(SC, 0, 0, SC, 0, 0); X.fillStyle = '#05080f'; X.fillRect(0, 0, W, H); const g = X.createRadialGradient(W / 2, H * .4, 0, W / 2, H * .4, 1300); g.addColorStop(0, '#11285c'); g.addColorStop(1, '#05080f'); X.fillStyle = g; X.fillRect(0, 0, W, H);
+  X.strokeStyle = 'rgba(124,176,255,.05)'; X.lineWidth = 1.5; X.beginPath(); for (let x = -90 + (t * 30) % 90; x < W; x += 90) { X.moveTo(x, 0); X.lineTo(x, H); } for (let y = 0; y < H; y += 90) { X.moveTo(0, y); X.lineTo(W, y); } X.stroke();
+  for (let i = 0; i < 40; i++) { const x = (rnd(i, 1) * W + t * 15 * (rnd(i, 2) - .5) * 4 + W) % W, y = (rnd(i, 3) * H - t * 40 * (.3 + rnd(i, 4)) + H * 10) % H; X.fillStyle = `rgba(124,176,255,${.4 * (.5 + .5 * Math.sin(t * 2 + i))})`; X.beginPath(); X.arc(x, y, 2 + rnd(i, 5) * 3, 0, 7); X.fill(); }
+  X.save(); const z = 1 + t * .012; X.translate(W / 2, H / 2); X.scale(z, z); X.translate(-W / 2, -H / 2);
+  // 1 · hecho para tu empresa: la pantalla real con «Tu Empresa»
+  const o1 = 1 - cl((t - T(6) + .15) / .25); if (o1 > 0) { const a = eo(t / .35), w = 960, h = 600, cy = H * .36; X.save(); X.globalAlpha = o1; X.translate(W / 2, cy + (1 - a) * 200); X.scale(lerp(.85, 1, a) + t * .02, lerp(.85, 1, a) + t * .02); X.shadowColor = 'rgba(59,130,246,.6)'; X.shadowBlur = 70; X.fillStyle = '#1a1f29'; rr(-w / 2, -h / 2, w, h, 20); X.fill(); X.shadowColor = 'transparent';
+    X.save(); rr(-w / 2, -h / 2, w, h, 20); X.clip(); X.drawImage(im, 0, 0, im.naturalWidth, im.naturalWidth * h / w, -w / 2, -h / 2, w, h); X.restore(); X.strokeStyle = 'rgba(124,176,255,.7)'; X.lineWidth = 3; rr(-w / 2, -h / 2, w, h, 20); X.stroke();
+    const r = cl((t - T(4)) / .4); if (r > 0) { X.strokeStyle = BLUE; X.lineWidth = 6; X.shadowColor = BLUE; X.shadowBlur = 20; rr(-w / 2 + 6, -h / 2 + 8, w * .17 * eo(r), 60, 12); X.stroke(); } X.restore();
+    const c = ap(t, T(2), .3); if (c > 0) { X.save(); X.translate(W / 2, cy - 380); X.scale(c, c); X.font = font(40, 800); const tw = X.measureText('HECHO PARA TU EMPRESA').width + 130; X.fillStyle = 'rgba(16,19,26,.94)'; rr(-tw / 2, -38, tw, 76, 38); X.fill(); X.strokeStyle = 'rgba(255,255,255,.16)'; X.lineWidth = 2; X.stroke(); IA.icono(X, -tw / 2 + 52, 0, 50, { tipo: 'engranaje', col: 'azul' }); txt('HECHO PARA TU EMPRESA', 28, 2, { s: 40 }); X.restore(); } }
+  // 2 · 100 % tuyo
+  const o2 = cl((t - T(6) + .1) / .2) * (1 - cl((t - T(10) + .15) / .25)); if (o2 > 0) { const n = Math.round(100 * eio((t - T(6)) / .9)), cy = H * .36; X.save(); X.globalAlpha = o2; X.translate(W / 2, cy); const s = 1 + .06 * Math.exp(-Math.max(0, t - T(8) - .3) * 5) * (t > T(8)); X.scale(s, s);
+    IA.check(X, 0, -280, 90, (t - T(8)) / .6); txt(`${n} %`, 0, 0, { s: 230, w: 900, ls: -8 }); const a = ap(t, T(9) - .05, .3); if (a > 0) { X.save(); X.translate(0, 190); X.scale(a, a); X.fillStyle = BLUE2; X.shadowColor = 'rgba(29,78,216,.6)'; X.shadowBlur = 40; rr(-190, -62, 380, 124, 26); X.fill(); X.shadowColor = 'transparent'; txt('tuyo', 0, 4, { s: 96, w: 900 }); X.restore(); } X.restore(); }
+  // 3 · sin cuotas, sin suscripciones, sin pagar por usuario, sin volver a pagar
+  if (t > T(10) - .2) { const y0 = H * .17; FILAS.forEach(([s, ico, col, wi], k) => { const a = ap(t, T(wi) - .05, .32); if (a <= 0) return; const y = y0 + k * 190, w = 940; X.save(); X.translate(W / 2, y + 60); X.scale(a, a);
+      X.shadowColor = 'rgba(0,0,0,.45)'; X.shadowBlur = 40; X.shadowOffsetY = 16; X.fillStyle = 'rgba(20,24,33,.96)'; rr(-w / 2, -72, w, 144, 36); X.fill(); X.shadowColor = 'transparent'; X.shadowOffsetY = 0; X.strokeStyle = 'rgba(255,255,255,.12)'; X.lineWidth = 2; X.stroke();
+      const hb = X.createLinearGradient(0, -72, 0, 0); hb.addColorStop(0, 'rgba(255,255,255,.06)'); hb.addColorStop(1, 'rgba(255,255,255,0)'); X.fillStyle = hb; rr(-w / 2, -72, w, 72, [36, 36, 0, 0]); X.fill();
+      IA.icono(X, -w / 2 + 80, 0, 96, { tipo: ico, col }); txt(s, -w / 2 + 150, 2, { s: s.length > 22 ? 42 : 50, w: 800, a: 'left' }); IA.check(X, w / 2 - 64, 0, 34, (t - T(wi) - .15) / .5); X.restore(); }); }
+  X.restore();
+  if (D3) return;
+  subs(t);
+  const v = X.createRadialGradient(W / 2, H / 2, 600, W / 2, H / 2, 1300); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.45)'); X.fillStyle = v; X.fillRect(0, 0, W, H);
+  if (t < .2) { X.fillStyle = `rgba(255,255,255,${.85 * Math.pow(1 - t / .2, 2)})`; X.fillRect(0, 0, W, H); } }
+// subtítulos cinéticos dentro de la zona segura (los mismos que el anuncio)
+const BL = []; WD.forEach((w) => { (BL[w.b] = BL[w.b] || []).push(w); }); const HL = new Set(['empresa', 'tuyo', 'cuotas', 'suscripciones', 'usuario', 'nunca', 'más', 'usarlo']);
+function subs(t) { let k = -1; BL.forEach((ws, j) => { if (ws[0].s - .06 <= t) k = j; }); if (k < 0) return; const ws = BL[k], nx = BL[k + 1], end = nx ? nx[0].s - .06 : 999; if (t > ws[ws.length - 1].e + .9 && t < end) return;
+  const sz = 92; X.font = font(sz, 800); X.letterSpacing = `${-sz * .02}px`; const sp = X.measureText(' ').width, maxW = W - 150; const lines = [[]]; let lw = 0;
+  ws.forEach((w) => { const ww = X.measureText(w.w).width; if (lw + ww > maxW && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push([w, ww]); lw += ww + sp; });
+  const lh = sz * 1.12, y0 = H * .72 - (lines.length - 1) * lh / 2;
+  lines.forEach((ln, li) => { const tot = ln.reduce((a, [, ww]) => a + ww, 0) + sp * (ln.length - 1), y = y0 + li * lh; let vis = 0; ln.forEach(([w, ww], j) => { if (t >= w.s - .05) vis += ww + (j ? sp : 0); });
+    const al = cl((t - ln[0][0].s + .05) / .12) * (1 - cl((t - end) / .1)); if (al > 0 && vis > 0) { X.save(); X.globalAlpha = al * .78; X.fillStyle = '#080a0e'; rr(W / 2 - tot / 2 - 30, y - lh * .56, vis + 60, lh * 1.08, 22); X.fill(); X.restore(); }
+    let x = W / 2 - tot / 2; ln.forEach(([w, ww]) => { const p = (t - (w.s - .05)) / .16, out = cl((t - end) / .1); if (p > 0) { const e = eo(p), s = lerp(1.35, 1, e), hl = HL.has(w.w.toLowerCase().replace(/[.,]/g, ''));
+      X.save(); X.translate(x + ww / 2, y + (1 - e) * 26 - out * 30); X.scale(s, s); X.globalAlpha = cl(p * 2) * (1 - out); if (hl) { const bw = (ww + sz * .3) * eo(p * 1.3); X.fillStyle = BLUE2; rr(-bw / 2, -sz * .62, bw, sz * 1.2, sz * .18); X.fill(); }
+      X.font = font(sz, 800); X.letterSpacing = `${-sz * .02}px`; X.textAlign = 'center'; X.textBaseline = 'middle'; X.fillStyle = '#fff'; X.fillText(w.w, 0, sz * .04); X.restore(); } x += ww + sp; }); }); }
+sfx(.0, 'whoosh', .4); sfx(T(2), 'pop', .4); sfx(T(4), 'tick', .4); sfx(T(6) - .1, 'swoosh', .4); for (let k = 0; k < 8; k++) sfx(T(6) + k * .11, 'tick', .25); sfx(T(8) + .1, 'ding', .45); sfx(T(9), 'pop', .4);
+FILAS.forEach(([, , , wi]) => { sfx(T(wi) - .05, 'pop', .45); sfx(T(wi) + .2, 'tick', .35); });
+const tl = gsap.timeline({ paused: true });
+if (D3) { await new Promise((r) => { if (window.THREE) r(); else window.addEventListener('three', r); });
+  const S = [{ t0: 0, f: null, tr: 'cut', tm: 'lo' }], nrm = (w) => w.toLowerCase().replace(/[.,]/g, '');
+  const shot = (ctx, k, t) => { X = ctx; draw(t); };
+  const r3 = await window.APPLE3D({ W, H, S, CA, CB, XA: CA.getContext('2d'), XB: CB.getContext('2d'), shot, WD, BL, HL, nrm, DUR, hudOn: () => false, drawHud: () => {}, flash: (t) => t < .2 ? .85 * Math.pow(1 - t / .2, 2) : 0 });
+  montar(tl, { update: r3.draw }, DUR);
+} else montar(tl, { update: (t) => draw(t) }, DUR);
+})();
+</script></body></html>
