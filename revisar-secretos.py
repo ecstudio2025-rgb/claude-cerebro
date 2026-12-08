@@ -40,6 +40,8 @@ PERMITIDOS = [
     "STOREFRONT_TOKEN,", "$GOOGLE_API_KEY", "URLPatternComponentResult", "-----BEGIN PRIVATE KEY-----\\n...\\n",
     # 28-sep-2026: ejemplos curl que leen la clave de una variable de entorno
     "$GEMINI_API_KEY", "$ELEVENLABS_API_KEY", "= `INGEST_SECRET`",
+    # 8-dic-2026: skill seo, leen la clave con una función (revisado a mano)
+    "api_key = resolve_bing_api_key()", "token = get_matomo_token()", "api_key = get_keywordseverywhere_api_key()",
 ]
 
 EXT_TEXTO = {".md", ".txt", ".json", ".jsonl", ".py", ".js", ".ts", ".mjs", ".cjs", ".sh", ".ps1",

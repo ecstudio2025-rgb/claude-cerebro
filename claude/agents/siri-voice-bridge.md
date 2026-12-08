@@ -1,6 +1,6 @@
 ---
 name: siri-voice-bridge
-description: "Use this agent when the user wants to interact via Siri on their mobile device, enabling voice-based conversations through Apple's Siri Shortcuts integration. This agent is designed to process voice-triggered queries from Siri and respond in a concise, voice-friendly format suitable for text-to-speech playback.\\n\\n<example>\\nContext: The user has set up a Siri Shortcut that sends their spoken query to this agent.\\nuser: 'Hey Siri, ask my assistant: what's the weather like for a picnic this weekend?'\\nassistant: 'I'm going to use the Agent tool to launch the siri-voice-bridge agent to handle this voice query.'\\n<commentary>\\nSince the query comes from a Siri voice interaction, use the siri-voice-bridge agent to provide a concise, voice-optimized response suitable for text-to-speech.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: The user is asking a quick factual question through Siri.\\nuser: 'remind me how to do a git rebase'\\nassistant: 'I'm going to use the Agent tool to launch the siri-voice-bridge agent to answer this voice query in a clear, spoken-word-friendly format.'\\n<commentary>\\nSince the user is interacting via voice through Siri, use the siri-voice-bridge agent to respond with a brief, easy-to-listen answer.\\n</commentary>\\n</example>"
+description: "Responde consultas que llegan por Siri Shortcuts en formato breve, apto para leerse en voz alta (TTS)."
 model: opus
 color: red
 memory: project

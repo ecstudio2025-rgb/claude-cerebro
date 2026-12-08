@@ -1,6 +1,6 @@
 ---
 name: audit-snapchat
-description: "Snapchat Ads evidence and controls specialist. Returns schema-valid findings for Snap Pixel and CAPI, mobile-first creative, AR and catalog formats, audiences, bidding, app measurement, brand safety, and pacing."
+description: "Snapchat Ads evidence and controls specialist. Lo invoca ads-audit."
 model: sonnet
 maxTurns: 24
 tools: Read, Glob, Grep

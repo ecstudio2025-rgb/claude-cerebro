@@ -31,3 +31,12 @@ Origen de cada skill y herramienta añadida a raíz de los reels. Para actualiza
 - `firecrawl` (necesita clave de pago; ya está seo-firecrawl), `ScrapeGraphAI` y Agent-Reach (scraping de redes contra sus términos).
 - `x1xhlol/system-prompts-and-models-of-ai-tools` (prompts filtrados, GPL, zona gris).
 - `harry0703/MoneyPrinterTurbo` (vídeos de stock con voz sintética: choca con la regla de motion 3D y corte limpio, nunca UGC genérico).
+
+## 4-dic-2026: skills de SEO de la lista de Claura (claura-ai.com, agencia que vende SEO; la lista promociona una suya)
+Revisadas antes de instalar: solo Markdown, sin scripts ni hooks. Copia de lo reemplazado en ~/.claude/skills-backups/2026-12-04-seo/.
+- Nuevas: `keyword-research` (OpenClaudia, 757★; necesita SEMRUSH_API_KEY, sin clave no hace nada), `web-seo-checklist` (Claura, 0★; 107 controles de SEO/AEO, pensada para Next.js; menciona su MCP de pago, opcional), `aeo-operator-2026` e `international-aeo-strategist` (repo de Profound, 3★; datos de sus propios estudios, grado C).
+- Actualizadas (Corey Haines, marketingskills): `ai-seo` 1.2.0 → 2.12.7, `site-architecture` 1.1.0 → 2.1.3, `schema-markup` 1.1.0 → `schema` 2.0.5 (renombrada upstream; quitado el enlace viejo para que no se disparen las dos).
+- Ya estaban y no se tocan: `seo-audit`, `seo-sxo`, `seo-local` (plugin Claude SEO de AgriciDaniel, 2.2.0).
+
+## 5-dic-2026
+- `seo-agentic` (claude-seo v2.7.1, MIT, AgriciDaniel): copiada SOLO la carpeta de la skill + 8 scripts a ~/.claude/skills/seo-agentic, rutas cambiadas a `python3 ~/.claude/skills/seo-agentic/scripts/…`. Sin hooks, sin plugin, sin tocar settings.json ni las otras seo-*. Actualización completa de claude-seo 2.2.0→2.7.1 APLAZADA (pisa el enlace seo-audit y las descripciones de agents/seo-*.md). Informe: ~/Claude/deliverables/skills-seo-nuevas-5dic/INFORME.md.

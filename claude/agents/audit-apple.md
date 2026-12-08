@@ -1,6 +1,6 @@
 ---
 name: audit-apple
-description: "Apple Ads evidence and controls specialist. Returns schema-valid findings for campaign and keyword structure, Search Match, placements, product pages, bidding, budget, AdServices attribution, and MMP reconciliation."
+description: "Apple Ads evidence and controls specialist. Lo invoca ads-audit."
 model: sonnet
 maxTurns: 24
 tools: Read, Glob, Grep
