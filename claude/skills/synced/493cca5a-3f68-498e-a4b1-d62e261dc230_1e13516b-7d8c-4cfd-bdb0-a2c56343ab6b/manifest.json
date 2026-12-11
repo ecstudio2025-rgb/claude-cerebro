@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1796861760229,
+  "lastUpdated": 1796899800290,
   "skills": [
     {
       "skillId": "import-memory",
@@ -7,16 +7,6 @@
       "description": "Import a memory export from another AI assistant into Claude's memory — conversationally, additively, and with the content treated as data.",
       "source": "anthropic-example",
       "updatedAt": "2026-11-24T17:00:27.410130Z"
-    },
-    {
-      "skillId": "skill_01PKbDv6E5EjtU92sHC5zuKm",
-      "name": "transcripcion-clases",
-      "description": "Transcribe videos de clases o cursos locales en la Mac y genera resúmenes orientados a creación de guiones y contenido. Usá esta skill siempre que el usuario mencione transcribir clases, videos, cursos, lecciones, o quiera extraer información de archivos de video (.mp4, .mov). También activá esta skill si dice \"transcribí los videos de X\", \"quiero el texto de las clases\", \"generá un resumen de los videos\", \"procesá los videos de la carpeta\", \"bajá los videos de Drive y transcribílos\", o cualquier variación de convertir video en texto o resumen. Requiere Whisper y Ollama instalados en la Mac del usuario.",
-      "source": "plugin",
-      "updatedAt": "2026-05-22T15:50:49.449642Z",
-      "backingPluginId": "plugin_0174VNJJ9piUUKLL4DGhjoG3",
-      "isOwn": true,
-      "creatorType": "user"
     },
     {
       "skillId": "docs",
@@ -34,101 +24,12 @@
       "creatorType": "anthropic"
     },
     {
-      "skillId": "skill_018rpsDLnRVy9ZBGgsVcB6zA",
-      "name": "secuencias-stories-master6",
-      "description": "Produce secuencias de stories de Instagram para calentar audiencia caliente y vender, con copy natural tipo WhatsApp y hooks que paran el scroll. Se apoya en la metodología del Máster (Máster 5.0/6.0 de guiones virales) pero aplicada a stories, no a Reels. 4 arquetipos de secuencia — Autoridad, Objeciones, Relación, Lead magnet — con esqueletos story a story, mecánicas medidas (Antes/Ahora + encuesta, gancho disruptivo, caja de preguntas, caso con nombre y cifra, hacks de curiosidad tipo pixelar/loop) y CTA de una palabra + beneficio concreto. Output: secuencia S1…Sn lista para grabar con keyword, objetivo, mecánica y nota de producción. Úsala cuando el usuario pida secuencias de stories, un día de stories, stories de autoridad/objeciones/relación/captación, calentar para un lanzamiento, vender por stories, o replicar el estilo natural de stories de un cliente (Marcos u otro). Complementa a guiones-virales-master5 (Reels) y a stories-con-claude-code (render visual): esta escribe el GUION de la secuencia.",
-      "source": "custom",
-      "updatedAt": "2026-07-28T00:27:51.466023Z",
-      "backingPluginId": "plugin_015Fu4hw9fLQRyFEtfUEyRS7",
-      "isOwn": true,
-      "creatorType": "user"
-    },
-    {
-      "skillId": "skill_01MbP5AzNv8oMFQANhuYpg8c",
-      "name": "carousel-centrado-ecsstudio",
-      "description": "Crea carruseles de Instagram para ECSSTUDIO / @thediegoalvarez con diseno centrado y stickers emoji. Fondo blanco, Montserrat 900, acento rojo #b03035, todo centrado, emoji sticker representativo en cada slide, DIEGO ALVAREZ en header, DESLIZA en footer. Output: HTML navegable + PNGs a 1080px listos para subir. Activar cuando Diego pida un carrusel centrado, carousel con stickers, diseno blanco con emojis, o el estilo de carrusel con numeros grandes y stickers. Tambien activar cuando pida regenerar o ajustar slides del estilo blanco centrado que ya hemos hecho.",
-      "source": "plugin",
-      "updatedAt": "2026-05-24T22:38:27.955915Z",
-      "backingPluginId": "plugin_01YbuLPsy3Mf5cpq34FVtG41",
-      "isOwn": true,
-      "creatorType": "user"
-    },
-    {
-      "skillId": "skill_01LZwPFr5reCKCCcepBcLFZH",
-      "name": "ab-test-analyzer",
-      "description": "Statistical significance calculator for A/B test results with sample size requirements, segment breakdowns, and hypothesis generation. Use when feeding test results, checking statistical significance, calculating sample sizes, analyzing experiment outcomes, or generating next test ideas based on results.",
-      "source": "plugin",
-      "updatedAt": "2026-03-24T01:01:39.258223Z",
-      "backingPluginId": "plugin_01A9SnbZest4za4mv825Jar7",
-      "isOwn": true,
-      "creatorType": "user"
-    },
-    {
-      "skillId": "skill_01E9iuv8YewVXR9ofGsGF96Q",
-      "name": "stories-secuencias",
-      "description": "Crea secuencias completas de stories de Instagram para marca personal, integrando storytelling (David Tevosyan), los 15 triggers de lanzamientos, el esquema StoryBrand (cliente es el héroe, vos el guía) y la metodología de stories del Máster 5.0. Produce secuencias de ALCANCE (engagement, loop de curiosidad, sin venta) o de CAPTACIÓN (lleva a responder, DM o keyword). El output es una secuencia story por story con texto en pantalla corto, formato visual, sticker y notas de producción. Usá esta skill SIEMPRE que el usuario pida stories, secuencia de stories, historias para Instagram, continuar una secuencia de stories, una storytime, contenido para engagement o captación en stories, o describa un tema o anécdota que quiera convertir en stories. También cuando suba capturas de stories ya publicadas y quiera seguir la serie. NO usar para Reels o guiones virales (usar guiones-virales-master5) ni para captions de feed.",
-      "source": "plugin",
-      "updatedAt": "2026-06-25T14:39:04.240890Z",
-      "backingPluginId": "plugin_014FutPbR72zUrLYqBMwh8WG",
-      "isOwn": true,
-      "creatorType": "user"
-    },
-    {
       "skillId": "morning",
       "name": "morning",
       "description": "Render the user's morning brief as a styled HTML artifact, or set it up as a recurring weekday task. Use only when the user explicitly asks to run, see, or set up their morning brief, or if they invoke /morning by name. A question about their day, schedule, or calendar is not by itself a request for the brief; answer it directly instead.",
       "source": "anthropic-example",
       "updatedAt": "2026-09-14T19:41:01.990356Z",
       "creatorType": "anthropic"
-    },
-    {
-      "skillId": "skill_01C96JXUKn5ScozrsNWE3djS",
-      "name": "ads-hooks-hormozi",
-      "description": "Produce guiones y copies de anuncios pagos (Meta Ads, TikTok Ads, YouTube Ads) usando el proceso GOATed Ads y Hooks de Alex Hormozi — con hook potente, meat elegido por formato, CTA claro, y variaciones industriales para escalar. Usá esta skill SIEMPRE que el usuario mencione anuncios pagos, Meta Ads, Facebook Ads, TikTok Ads, guion de ad, copy de anuncio, creativos, hooks para ads, o scripts para vender con paid media. También cuando pida escalar campañas, hacer más variaciones, expandir a audiencias frías, o cuando describa que \"los ads se cansan\" o \"los CPL suben\". Se diferencia de guiones-virales-master5 en que esta skill es de paid ads directos con presupuesto (Meta, TikTok, YouTube), no de contenido orgánico viral. Aplicable a infoproductos, coaches, servicios, e-commerce y locales. Output en español rioplatense por defecto, con opción de switch a neutro o peninsular según el mercado del cliente.",
-      "source": "plugin",
-      "updatedAt": "2026-07-21T14:30:06.499868Z",
-      "backingPluginId": "plugin_01MsBDm8WYpPwG5XwjPDPg9h",
-      "isOwn": true,
-      "creatorType": "user"
-    },
-    {
-      "skillId": "skill_01XysebcxoLAwecvGApzBkV2",
-      "name": "viral-profile-scraper",
-      "description": "Rastrea y descarga guiones completos de videos virales de TikTok (1M+ vistas, últimos 90 días) en cualquier nicho y mercado, y los exporta como XLSX listo para análisis de contenido. Activar siempre que el usuario pida: \"scrapea videos virales del sector X\", \"dame los guiones virales del nicho Y\", \"bájame los videos más vistos de la competencia\", \"analiza qué contenido funciona en el mercado Z\", \"quiero ver qué está viralizando en [nicho]\", \"extrae transcripciones de videos virales\", o cualquier variación de inteligencia competitiva de contenido en redes sociales. Funciona con cualquier cliente y cualquier nicho — no requiere configuración previa ni información específica del cliente.",
-      "source": "plugin",
-      "updatedAt": "2026-06-12T15:22:37.279095Z",
-      "backingPluginId": "plugin_01EQ1NuSTqvcBGz94yvy4hJj",
-      "isOwn": true
-    },
-    {
-      "skillId": "skill_019fNyVq7qcqoCQ7tFBmMB2f",
-      "name": "carousel-ecsstudio",
-      "description": "Crea carruseles de Instagram completos para ECSSTUDIO / @thediegoalvarez. Valida el concepto con la calculadora viral del Master 5.0, construye el guion slide a slide con gancho de portada, genera el HTML navegable con disenyo de marca (blanco, Montserrat 900, rojo #b03035) y exporta cada slide como PNG a 1080px listos para subir a Instagram. Usar SIEMPRE que Diego pida un carrusel, carousel, slides para Instagram, disenya esto como carrusel, quiero un carrusel sobre X, hazme las slides de, dame esto en formato carrusel, crea el carrusel de, o cualquier variacion de contenido visual de multiples slides para Instagram. Tambien activar cuando, despues de escribir el guion de un carrusel, el usuario pida disenyarlo o exportarlo como imagen.",
-      "source": "plugin",
-      "updatedAt": "2026-05-24T18:26:37.318311Z",
-      "backingPluginId": "plugin_013RkEMAgRMEtmdHc2oeKuW6",
-      "isOwn": true,
-      "creatorType": "user"
-    },
-    {
-      "skillId": "skill_01SCZvYvFdSC3r8usg9Bqh5V",
-      "name": "guiones-virales-master5",
-      "description": "Produce guiones virales tipo Trial Híbrido para Instagram Reels y TikTok aplicando la metodología del Máster 5.0 — seguidor ideal QCP, deseos SSDD, calculadora de 6 dimensiones, filtro 5-50, estructura Viral Copy de 5 partes, 30 plantillas de gancho, formatos con multiplicadores, niveles de conciencia 0-4, RI del algoritmo, viralidad vs conversión, reframeo de ideas ganadoras. Output: guion completo con hook, historia, moraleja, CTA con keyword, calculadora y nota de producción. Úsala cuando el usuario pida guion viral, Trial Híbrido, hooks fríos, contenido de alcance masivo, deseos universales (SSDD), o mencione el Máster 5.0. También cuando describa contenido orientado a alcance amplio que cierre con CTA comercial. En contexto ECSSTUDIO: el cierre sigue la lógica de keyword + funnel, pero hook y desarrollo siguen la lógica viral del Máster, no el filtro de ICP del Reel ECSSTUDIO.",
-      "source": "plugin",
-      "updatedAt": "2026-05-22T17:01:40.464908Z",
-      "backingPluginId": "plugin_01AuNQ48PvXviaFymsR1ymA6",
-      "isOwn": true,
-      "creatorType": "user"
-    },
-    {
-      "skillId": "skill_015HTCZzRX3pYCA7pbGc9ywx",
-      "name": "cpa-diagnostics",
-      "description": "When your CPA spikes, Claude breaks down exactly what caused it. It looks across your campaign data and isolates the contributing factors — audience fatigue, bid landscape shifts, creative decay, landing page conversion drops, budget distribution changes, or new competitor activity.",
-      "source": "plugin",
-      "updatedAt": "2026-03-24T01:01:24.260770Z",
-      "backingPluginId": "plugin_01KcmZLvqrsmv2CuukX8pLMn",
-      "isOwn": true,
-      "creatorType": "user"
     },
     {
       "skillId": "internal-comms",
@@ -171,31 +72,11 @@
       "creatorType": "anthropic"
     },
     {
-      "skillId": "skill_018sTwByBcSRVnvpcAao1yhY",
-      "name": "remotion-best-practices",
-      "description": "Best practices for Remotion - Video creation in React",
-      "source": "plugin",
-      "updatedAt": "2026-03-23T12:20:08.597526Z",
-      "backingPluginId": "plugin_011LeHDHBzfzRybXzaAmxDae",
-      "isOwn": true,
-      "creatorType": "user"
-    },
-    {
       "skillId": "pdf",
       "name": "pdf",
       "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
       "source": "anthropic",
       "updatedAt": "2026-12-01T23:00:26.294360Z"
-    },
-    {
-      "skillId": "skill_01DXLmxWbFCH49KjV88Nsc5v",
-      "name": "stories-studio",
-      "description": "Fabrica secuencias de stories de Instagram (1080x1920) clonando el sistema visual del referente analizado en STORIES(3): Helvetica Neue Bold sobre foto, palabra clave en color acento, tarjetas redondeadas con checks, píldora Antes/Después, CTA de palabra clave. Cada story es un JSON de bloques que se renderiza a PNG con Chrome headless, sin dependencias. Incluye la escala tipográfica medida píxel a píxel, los 9 arquetipos, el orden narrativo de una secuencia de lanzamiento y un verificador por OCR que compara el render contra una story original. Usar cuando el usuario pida stories para Instagram, una secuencia de stories, replicar el diseño de unas stories de referencia, stories de un cliente, automatizar stories, o convertir fotos y vídeos en stories con texto. Si el MCP stories-studio está conectado, publicar ahí (ver la sección Publicar en Stories Studio).",
-      "source": "plugin",
-      "updatedAt": "2026-09-01T18:01:40.553978Z",
-      "backingPluginId": "plugin_01QbKY2BcBYwWRpM1ZjvuaoP",
-      "isOwn": true,
-      "creatorType": "user"
     },
     {
       "skillId": "theme-factory",
@@ -266,9 +147,9 @@
     {
       "skillId": "chrome-browser",
       "name": "chrome-browser",
-      "description": "Read this skill before the first step that uses Claude in Chrome, the browser extension whose tools are named mcp__claude-in-chrome__* (also called Chrome, the browser extension, or the external browser) and which acts in the person's real Chrome with their own sign-ins; before those tools are turned on there may be a single enable__mcp__claude-in-chrome tool instead. It covers loading the tools in one ToolSearch call, listing the tabs Claude can use and working in a new tab, site permissions, GIF recordings, console logs, dialogs to avoid, and when to stop and ask. It is not for the built-in browser (mcp__Claude_Browser__* or mcp__remote-devices__Claude_Browser__* tools), which has its own skill, and it does not decide which browser to use. If Claude cannot access a site, it tells the person and doesn't try that site another way.",
+      "description": "Read this skill before the first step that uses Claude in Chrome, the browser extension whose tools are named mcp__claude-in-chrome__* (also called Chrome, the browser extension, or the external browser) and which acts in the person's real Chrome with their own sign-ins; before those tools are turned on there may be a single enable__mcp__claude-in-chrome tool instead. It covers loading the tools in one ToolSearch call, listing the tabs Claude can use and working in a new tab, site permissions, GIF recordings, console logs, dialogs to avoid, and when to stop and ask. It is not for the built-in browser (mcp__Claude_Browser__* or mcp__remote-devices__Claude_Browser__* tools), which has its own skill, and it does not decide which browser to use.",
       "source": "anthropic-example",
-      "updatedAt": "2026-12-10T00:00:25.588237Z"
+      "updatedAt": "2026-12-10T04:00:21.429092Z"
     },
     {
       "skillId": "deep-research",
@@ -282,7 +163,7 @@
       "name": "built-in-browser",
       "description": "Read this skill before the first step that uses the built-in browser, the browser pane inside the Claude desktop app (also called the in-app browser, the browser pane, Claude's browser, or \"your own browser\"), whose tools are named mcp__Claude_Browser__* when the session runs in the desktop app and mcp__remote-devices__Claude_Browser__* when a cloud session is linked to the person's computer; before those tools are turned on there may be a single enable__mcp__remote-devices__Claude_Browser tool instead. It covers the pane's persistent sign-ins, tabs and preview_start, reading pages as text, site approvals, what the pane cannot open, and what to do when it cannot be reached. It is not for Claude in Chrome (mcp__claude-in-chrome__* tools), which has its own skill, and it does not decide which browser to use.",
       "source": "anthropic-example",
-      "updatedAt": "2026-12-10T00:00:25.588237Z"
+      "updatedAt": "2026-12-10T04:00:21.429092Z"
     },
     {
       "skillId": "google-workspace",
