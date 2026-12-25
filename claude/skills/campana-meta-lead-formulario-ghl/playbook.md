@@ -65,14 +65,14 @@ Cada fase acaba en una **puerta**. Si no se cumple, no se pasa a la siguiente.
 
 ## Fase 5. Flujos de GHL: pipeline, aviso y nutrición
 
-Flujo principal (ej. «Inscripción Curso Acrygel: pipeline y aviso», `dc66b0d3`), disparado por el mismo formulario:
+Flujo principal (ej. «Inscripción Curso <PRODUCTO>: pipeline y aviso», `dc66b0d3`), disparado por el mismo formulario:
 
 1. Crear o actualizar oportunidad → pipeline del producto, etapa «Inscrita».
 2. Notificación interna → Email → «Correo electrónico personalizado» = cliente principal; segundo destinatario en **Cc** (comas en el mismo campo dan error). Deja «Desde el nombre» vacío o rellena también el correo remitente. Asunto con `{{contact.name}} {{contact.phone}}`. Cuerpo: datos + «llamadla ahora; si no coge, WhatsApp y otro intento por la tarde» + qué etapa mover.
 3. Correo 1 (al momento) → Esperar 1 día → Correo 2 → Esperar 1 día → Correo 3 → Esperar 1 día → Correo 4. Remitente: nombre y correo del cliente.
 4. Configuración del flujo: «Detener en respuesta» ON. «Permitir reentrada» ON. Sin ventana horaria (retrasaría el aviso).
 5. Flujo «<producto>: sacar de nutrición al pagar reserva»: disparador «Cambio de fase de la secuencia» con filtros pipeline = el del producto y fase = «Reserva pagada» → acción «Elimine del flujo de trabajo» → «Otro flujo de trabajo» → el principal (y el de aviso final). Ojo: al elegir «Otro flujo» GHL preselecciona el propio flujo; quítalo.
-6. Flujo de aviso final con fecha real (caso real: «Acrygel: último aviso mar 24-nov», `3dc90e9c`): disparador formulario → «Esperar hasta una fecha/hora específica» (martes 24-nov 09:00) → Correo 5. Quien entra después de esa hora tiene que salir del flujo sin recibirlo (si no, le llegan el correo 1 y el 5 a la vez): pon esa condición y compruébala. Detener en respuesta ON. Añádelo también al flujo de sacar.
+6. Flujo de aviso final con fecha real (caso real: «<PRODUCTO>: último aviso mar 24-nov», `3dc90e9c`): disparador formulario → «Esperar hasta una fecha/hora específica» (martes 24-nov 09:00) → Correo 5. Quien entra después de esa hora tiene que salir del flujo sin recibirlo (si no, le llegan el correo 1 y el 5 a la vez): pon esa condición y compruébala. Detener en respuesta ON. Añádelo también al flujo de sacar.
 
 **Puerta:** los tres flujos publicados, nombres claros, y la lista de flujos muestra «Publicado» en todos.
 
@@ -92,7 +92,7 @@ Flujo principal (ej. «Inscripción Curso Acrygel: pipeline y aviso», `dc66b0d3
 3. Audiencia: si el nombre del conjunto dice «Mujeres 18-55» comprueba que la sugerencia lo diga (Mostrar sugerencias → Edad 18-55, Género Mujeres). Con Advantage+ es orientación, no límite.
 4. Fechas: fecha de fin marcada (fase 0). Presupuesto de campaña (fase 0).
 5. Anunciante UE: obligatorio; comprueba el check verde.
-6. Audience Network: la exclusión ya solo está en «Controles de cuenta», que afecta a todas las campañas de la cuenta (Lucía tenía otra activa). No se toca sin OK; se revisa el reparto a las 48 h.
+6. Audience Network: la exclusión ya solo está en «Controles de cuenta», que afecta a todas las campañas de la cuenta (la clienta tenía otra activa). No se toca sin OK; se revisa el reparto a las 48 h.
 7. Publicar: en campaña activa, cada cambio deja «Cambios sin publicar» hasta pulsar Publicar. Comprueba después que vuelve a «Activa / En proceso».
 
 **Puerta:** checklist de configuración de `references/pruebas-y-errores.md` completa.

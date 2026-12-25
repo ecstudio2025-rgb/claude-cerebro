@@ -13,7 +13,6 @@ Anuncio (Cliente potencial) → landing GHL (PageView) → formulario incrustado
    → el cliente llama o escribe por WhatsApp → mueve etapas → «Reserva pagada» saca de la nutrición
 ```
 
-Caso del que sale todo: Lucía García, curso de acrygel (14-nov-2026). Subcuenta GHL `vOXuP7SICDLsoNyQX6Km`, píxel `1497965162186833`, campaña `52655007867022`. Memoria: `lucia-campana-acrygel-nov2026.md`.
 
 ## Cuándo esta y no campana-meta-schedule
 

@@ -1,6 +1,5 @@
 # Textos y proceso comercial (plantillas con huecos)
 
-Origen: caso Lucía García, curso de acrygel con molde (14-nov-2026). Textos completos reales en `~/Claude/proyectos-clientes/lucia-biel/campana-acrygel/nutricion-formulario-correos.md`.
 
 Huecos: `<CLIENTE>` (quien firma), `<SEGUNDO>` (quien también llama), `<TEL>`, `<PRODUCTO>`, `<FECHAS>`, `<LUGAR>`, `<PRECIO>`, `<RESERVA>`, `<PAGO>` (Bizum o transferencia), `<INCLUYE>`, `<PLAZAS>`, `<MECANISMO>` (lo que lo diferencia), `<OBJECION>`.
 
@@ -97,7 +96,7 @@ Si no es el momento, no pasa nada.
 
 <CLIENTE>
 ```
-OJO: si existe el correo 5 (aviso final con fecha), el 4 NO puede decir «te escribo por última vez» ni «no te escribo más». Fue un fallo real (Lucía, 14-nov): se corrigió antes de que saliera ningún correo.
+OJO: si existe el correo 5 (aviso final con fecha), el 4 NO puede decir «te escribo por última vez» ni «no te escribo más». Fue un fallo real (14-nov): se corrigió antes de que saliera ningún correo.
 
 ## Correo 5 · aviso final con fecha (flujo aparte, «esperar hasta» la fecha)
 
@@ -114,7 +113,7 @@ Si esta vez no puede ser, no pasa nada.
 
 <CLIENTE>
 ```
-Flujo: Formulario enviado → Esperar «hasta una fecha/hora específica» (ej. martes 24-nov 09:00) con «Si esta fecha ya ha pasado: Eliminar contacto de la automatización» (así quien entra tarde no recibe dos correos a la vez) → Correo 5. Añade este flujo a la lista del flujo «sacar de nutrición al pagar reserva». Comprueba el día de la semana antes de escribirlo (Lucía: 28-nov fue sábado, no viernes). Si se conoce el número real de plazas libres, «quedan X de <PLAZAS>»; si no, no se pone.
+Flujo: Formulario enviado → Esperar «hasta una fecha/hora específica» (ej. martes 24-nov 09:00) con «Si esta fecha ya ha pasado: Eliminar contacto de la automatización» (así quien entra tarde no recibe dos correos a la vez) → Correo 5. Añade este flujo a la lista del flujo «sacar de nutrición al pagar reserva». Comprueba el día de la semana antes de escribirlo (en un caso real, el 28-nov fue sábado, no viernes). Si se conoce el número real de plazas libres, «quedan X de <PLAZAS>»; si no, no se pone.
 
 ## Página de gracias
 
