@@ -29,7 +29,9 @@ COMPILADOS = [(n, re.compile(p)) for n, p in PATRONES]
 
 # Valores que casan con "asignacion" pero no son secretos
 NO_SECRETOS = re.compile(r"(?i)^(?:process\.env|os\.environ|\$\{|<|your|tu_|xxx|example|placeholder|redacted|none|null|undefined|true|false|required|optional|string|getenv|test|fake|dummy|mock|sample"
-                         r"|[A-Za-z_][A-Za-z0-9_]*(?:\.[A-Za-z_][A-Za-z0-9_]*)+$)")
+                         r"|[A-Za-z_][A-Za-z0-9_]*(?:\.[A-Za-z_][A-Za-z0-9_]*)+$"
+                         # NOMBRE_DE_VARIABLE (solo mayusculas y guiones bajos, sin cifras): es el nombre de una variable, no su valor
+                         r"|(?-i:[A-Z]+(?:_[A-Z]+)+)[.,;:)]*$)")
 # URLs de ejemplo con usuario:clave que no apuntan a nada real
 URL_EJEMPLO = re.compile(r"(?i)@(?:localhost|127\.0\.0\.1|0\.0\.0\.0|host|db|postgres|example|your|test)|://(?:user|username|postgres|test|admin):(?:pass|password|postgres|test|secret)@")
 

@@ -24,6 +24,7 @@ Trabajo grande: plan corto primero (`writing-plans`). Agentes en paralelo solo c
 - **Meta.** Nunca la Marketing API con una app propia de developers (riesgo de ban del BM). Para escalar, duplicar el anuncio conservando el post original (prueba social).
 - **Identidades con evidencia.** Un correo o teléfono no se asigna a alguien por descarte.
 - **Transcripción siempre en local** (Whisper en el Mac), nunca por API de pago.
+- **Espacio en disco (norma absoluta)**: con menos de 10 GB libres, en el Mac o en un servidor, libero caché, temporales y restos de renders míos sin esperar a que lo pida; con menos de 5, antes de seguir. Nunca datos, bases, copias de seguridad ni carpetas ajenas sin mirarlas.
 - **Procesos largos**: con `run_in_background` del harness, no con `nohup … &` y `tail`, que deja copias duplicadas.
 - **Calendario de Diego**: solo reuniones con clientes o leads; alimenta la agenda de GHL. Recordatorios, por WhatsApp a sí mismo.
 - **Avisos técnicos** (setter caído, vigilantes) al técnico del equipo, no a Diego.
@@ -34,11 +35,12 @@ Trabajo grande: plan corto primero (`writing-plans`). Agentes en paralelo solo c
 - Carrusel: `carruseles-con-caricatura-diego`, `carrusel-gemini` · Stories: `stories-con-claude-code`, `secuencias-stories-master6`
 - Caption, post, calendario: `social-content`, `copy-editing`
 - Cortar vídeos, silencios, subtítulos: `clips-cortos-de-videos-largos`, `edicion-de-videos-ia`, MCP `impulso-cut` (se sube al Cut, nunca al editor local)
-- Anuncio animado: `anuncios-motion-3d` (nunca UGC con personas generadas)
+- Anuncio animado: `motion-blender-csl` (VP08 blanco, VP09 neón; por defecto en CSL) · con caricatura, `anuncios-motion-3d` (nunca UGC con personas generadas)
 - Meta: `campana-meta-schedule`, `ads-meta`; números `ads-math`; revisión `ads-audit` · Google Ads: `google-ads-360`, `google-ads-optimizar-escalar`
 - Propuesta S360 o diagnóstico: `propuestas-sprint360`, `diagnostico-360` + `kb-mercado/10-bienes-de-confianza.md`
 - ¿Tiene sentido esta idea u oferta?: `consejo` · Prospección y frío: `cold-email`, `lead-magnets`, `email-sequence`
 - Contrato, RGPD, aviso legal: `abg-mercantil-revision`, `legalcode-services-agreement-drafter`, `lw-dpa-art28-gdpr`, `abg-proteccion-datos-rat`
+- Demos de CSL para leads (las pendientes, una sola, ampliar o rehacer): `demos-csl`, siempre; ella decide chasis, diseño y pruebas, y para publicar espera el sí de Diego
 - Software CSL: `spec-kit` > `writing-plans` > `test-driven-development` > `verification-before-completion`; fallos `systematic-debugging`
 - Web, landing, demo que no parezca IA: `impeccable` o `apple-design` + `design-md-marcas`; React `react-best-practices`; probar `webapp-testing`
 - Que convierta: `page-cro`, `form-cro` · SEO: `seo-sem-360` (cliente completo), `seo-audit`, `seo-local`, `seo-geo`
