@@ -92,7 +92,7 @@ Flujo principal (ej. «Inscripción Curso <PRODUCTO>: pipeline y aviso», `dc66b
 3. Audiencia: si el nombre del conjunto dice «Mujeres 18-55» comprueba que la sugerencia lo diga (Mostrar sugerencias → Edad 18-55, Género Mujeres). Con Advantage+ es orientación, no límite.
 4. Fechas: fecha de fin marcada (fase 0). Presupuesto de campaña (fase 0).
 5. Anunciante UE: obligatorio; comprueba el check verde.
-6. Audience Network: la exclusión ya solo está en «Controles de cuenta», que afecta a todas las campañas de la cuenta (la clienta tenía otra activa). No se toca sin OK; se revisa el reparto a las 48 h.
+6. Audience Network: la exclusión ya solo está en «Controles de cuenta», que afecta a todas las campañas de la cuenta (el cliente tenía otra activa). No se toca sin OK; se revisa el reparto a las 48 h.
 7. Publicar: en campaña activa, cada cambio deja «Cambios sin publicar» hasta pulsar Publicar. Comprueba después que vuelve a «Activa / En proceso».
 
 **Puerta:** checklist de configuración de `references/pruebas-y-errores.md` completa.

@@ -41,7 +41,7 @@
 
 ## Audiencia y ubicaciones
 
-- Advantage+ con sugerencias: «Mostrar sugerencias» → Edad (selects mínimo y máximo) y Género (radio). El nombre del conjunto no configura nada: el de una clienta decía «Mujeres 18-55» y no tenía sugerencia puesta.
+- Advantage+ con sugerencias: «Mostrar sugerencias» → Edad (selects mínimo y máximo) y Género (radio). El nombre del conjunto no configura nada: el de un cliente decía «Mujeres 18-55» y no tenía sugerencia puesta.
 - La exclusión de ubicaciones ya no está en el conjunto: aviso «Pronto habrá cambios en la configuración de la ubicación». Solo queda en **Controles de cuenta** y afecta a toda la cuenta, incluidas otras campañas del cliente.
 - Meta no tiene «Mallorca» como región: radio desde un municipio central (Inca +55 km).
 

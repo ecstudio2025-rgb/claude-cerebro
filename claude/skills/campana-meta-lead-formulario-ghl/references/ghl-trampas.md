@@ -1,4 +1,4 @@
-# Trampas de GHL comprobadas (14-nov-2026, subcuenta de una clienta)
+# Trampas de GHL comprobadas (14-nov-2026, subcuenta de un cliente)
 
 Navegador: Chrome real de Diego por el Chrome MCP. Usa la pestaña visible; en pestañas ocultas las capturas dan timeout (CDP «renderer frozen»).
 
