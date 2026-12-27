@@ -28,6 +28,7 @@ Trabajo grande: plan corto primero (`writing-plans`). Agentes en paralelo solo c
 - **Procesos largos**: con `run_in_background` del harness, no con `nohup … &` y `tail`, que deja copias duplicadas.
 - **Calendario de Diego**: solo reuniones con clientes o leads; alimenta la agenda de GHL. Recordatorios, por WhatsApp a sí mismo.
 - **Avisos técnicos** (setter caído, vigilantes) al técnico del equipo, no a Diego.
+- **Entregar (27-dic)**: al terminar un fichero que Diego tiene que ver, abrirlo sin que lo pida (`open`, una sola vez, no en rutinas). Propuesta, contrato y factura, siempre en PDF. Al cerrar un encargo, tres líneas: hecho, comprobado, falta.
 - **Copy y guiones** se entregan en el chat para leerlos ahí, no solo en un fichero.
 
 ## Mapa del día a día: qué skill usar (cuando varias parecen valer)
